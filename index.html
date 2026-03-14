@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lydia Hosanna | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Small helper for the smooth scroll fix */
+        html { scroll-behavior: smooth; }
+        
+        /* Making text a bit larger for better visual impact as requested */
+        .intro-description { font-size: 1.1rem !important; }
+        .name { font-size: 5rem !important; line-height: 1.1; }
+        .page-title { font-size: 4rem !important; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">LYDIA HOSANNA</div>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    
+    <label for="nav-toggle" class="hamburger-menu">
+        <span class="line line-1"></span>
+        <span class="line line-2"></span>
+        <span class="line line-3"></span>
+    </label>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="nav-box">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-container">
+        <div class="hero-text">
+            <h1 class="name">Lydia<br>Hosanna</h1>
+            <p class="title">Aspiring Surgeon & Web Designer</p>
+            <p class="intro-description">
+                Grade 11 student at Akaki Adventist School. Combining medical precision with modern design.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-white">View Projects</a>
+                <a href="about.html" class="btn-outline">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/photo_circle.jpg" alt="Lydia Hosanna" class="profile-img">
+        </div>
+    </div>
+</section>
+
+<section id="about" class="about-main">
+    <h1 class="page-title">About Me</h1>
+    <div class="glass">
+        <h2 class="handwriting-heading" style="font-size: 3rem;">The Future of Medicine</h2>
+        <p class="intro-description">
+            I am a dedicated Grade 11 student aiming to become a physician, surgeon, or biochemist with a focus on genetics. 
+            I bridge the gap between complex medical data and beautiful human experiences.
+        </p>
+        
+        <table class="skills-table">
+            <thead>
+                <tr><th>Category</th><th>Details</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Education</strong></td><td>Akaki Adventist School</td></tr>
+                <tr><td><strong>Goal</strong></td><td>Biochemistry & Genetics</td></tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section id="projects" class="projects-main">
+    <h1 class="page-title">Creative Portfolio</h1>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px;">
+        
+        <div class="glass" style="margin-bottom: 0; text-align: center;">
+            <video controls class="project-media" style="width: 100%; border-radius: 10px;">
+                <source src="images/video_3gen_editing.mp4" type="video/mp4">
+            </video>
+            <h3 style="margin-top: 15px;">Genetics Research</h3>
+            <p class="intro-description" style="margin-bottom: 0; font-size: 0.9rem;">Digital exploration of biological data.</p>
+        </div>
+
+        <div class="glass" style="margin-bottom: 0; text-align: center;">
+            <img src="images/photo_cosmetics.jpg" alt="Branding & Design" class="project-media" style="width: 100%; height: 220px; border-radius: 10px; object-fit: cover;">
+            <h3 style="margin-top: 15px;">Branding & Design</h3>
+            <p class="intro-description" style="margin-bottom: 0; font-size: 0.9rem;">A web design project focused on high-end cosmetic aesthetics and layout.</p>
+        </div>
+
+        <div class="glass" style="margin-bottom: 0; text-align: center;">
+            <video controls class="project-media" style="width: 100%; height: 220px; border-radius: 10px; object-fit: cover; background: #000;">
+                <source src="images/video_international.mp4" type="video/mp4">
+            </video>
+            <h3 style="margin-top: 15px;">Global Relations</h3>
+            <p class="intro-description" style="margin-bottom: 0; font-size: 0.9rem;">A multimedia presentation on international diplomacy and humanitarian efforts.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact-main">
+    <h1 class="page-title">Get In Touch</h1>
+    
+    <div style="display: flex; gap: 30px; justify-content: center; align-items: flex-start; flex-wrap: wrap;">
+        
+        <div class="glass" style="flex: 1; min-width: 300px; max-width: 550px; margin-bottom: 0;">
+            <form action="#" class="contact-form">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Your email" required>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="4" placeholder="How can I help?"></textarea>
+                </div>
+                <button type="submit" class="btn-white" style="width: 100%;">Send Message</button>
+            </form>
+        </div>
+
+        <div style="flex: 0.4; min-width: 250px;">
+            <div class="glass" style="padding: 30px;">
+                <h3 style="color: #3498db; margin-bottom: 10px;">Contact Details</h3>
+                <p style="font-size: 0.95rem; color: rgba(255,255,255,0.7); line-height: 1.8;">
+                    <strong>Location:</strong><br>
+                    Addis Ababa, Ethiopia<br><br>
+                    <strong>Academic Inquiry:</strong><br>
+                    lydia.hosanna@example.com
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Lydia Hosanna | Grade 11 Portfolio Project</p>
+</footer>
+
+</body>
+</html>
